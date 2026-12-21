@@ -1,5 +1,5 @@
 # ── Base común: sistema y Chromium ─────────────────────────────────────
-FROM node:20-alpine AS base
+FROM node:24-alpine AS base
 
 # Chromium del repositorio de Alpine (arquitectura nativa: funciona en x86 y ARM)
 RUN apk add --no-cache \
